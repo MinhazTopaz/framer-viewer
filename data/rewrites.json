@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/securingai",
+      "destination": "https://orange-sheets-502305.framer.app/securingai"
+    }
+  ]
+}
